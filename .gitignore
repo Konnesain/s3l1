@@ -1,0 +1,8 @@
+*.out
+*.o
+l1
+.vscode
+text.txt
+l1_cpp
+l1_go
+LR1_2025.pdf
